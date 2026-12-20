@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f7f4"><meta name="description" content="Aide lexicale professionnelle personnalisable pour les personnes aphasiques.">
+<title>MPR Lexique — retrouver ses mots</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="shell">
+<header><div class="brand"><div class="mark" aria-hidden="true">Aa</div><div><p class="eyebrow">OUTIL DE COMMUNICATION</p><h1>MPR Lexique</h1><p class="sub">Retrouver ses mots, à son rythme.</p></div></div><button id="favToggle" class="quiet" aria-pressed="false">☆ Favoris <span id="favCount">0</span></button></header>
+<section class="intro"><p>Un vocabulaire médical organisé pour faciliter l’accès aux mots pendant le travail et les échanges du quotidien.</p><div class="notice">Cet outil aide à communiquer. Il ne remplace ni l’orthophonie ni une évaluation médicale.</div></section>
+<section class="search"><label for="search">Rechercher un mot ou une expression</label><div class="searchrow"><input id="search" type="search" placeholder="Ex. : spasticité, marche, douleur…" autocomplete="off"><button id="clear" class="quiet" aria-label="Effacer la recherche">Effacer</button></div><p class="hint">Vous pouvez chercher même si vous ne connaissez qu’une partie du mot.</p></section>
+<nav id="breadcrumbs" aria-label="Fil d’Ariane"><button data-home>Accueil</button></nav>
+<section id="content" aria-live="polite"></section>
+<section id="selected" class="selected hidden" aria-live="polite"><div><p class="eyebrow">MOT SÉLECTIONNÉ</p><h2 id="selectedWord"></h2><p id="selectedMeta" class="hint"></p></div><div class="actions"><button id="speak" class="primary">▶ Écouter</button><button id="copy" class="secondary">Copier</button><button id="star" class="secondary">☆ Ajouter aux favoris</button></div></section>
+<footer><p>Version prototype · Vocabulaire à personnaliser et à faire valider par des personnes aphasiques, des orthophonistes et des professionnels de MPR.</p><p><a href="https://github.com/" target="_blank" rel="noreferrer">Projet libre et collaboratif</a> · Aucune donnée de recherche n’est envoyée à un serveur.</p></footer>
+</main><script src="app.js"></script></body></html>
